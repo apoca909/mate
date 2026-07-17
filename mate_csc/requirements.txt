@@ -1,0 +1,16 @@
+# Python 3.11
+# uv pip install -r requirements.txt
+
+# PyTorch CUDA 12.4
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+
+# 核心依赖
+transformers==4.33.0
+seqeval
+tensorboardX
+scikit-learn
+matplotlib
+gradio
